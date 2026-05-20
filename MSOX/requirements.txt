@@ -1,0 +1,6 @@
+# Keysight MSO-X 3014T live-stream requirements
+pyvisa>=1.13
+pyvisa-py>=0.7        # pure-Python VISA backend (no NI-VISA needed)
+zeroconf>=0.80        # mDNS for msox.local hostname resolution
+numpy>=1.24
+matplotlib>=3.7
